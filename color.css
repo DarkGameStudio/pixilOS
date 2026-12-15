@@ -1,0 +1,9 @@
+:root {
+  --red:    #FF0000; /* 红 */
+  --orange: #FF7F00; /* 橙 */
+  --yellow: #FFFF00; /* 黄 */
+  --green:  #00FF00; /* 绿 */
+  --cyan:   #00FFFF; /* 青 */
+  --blue:   #0000FF; /* 蓝 */
+  --purple: #8B00FF; /* 紫 */
+}

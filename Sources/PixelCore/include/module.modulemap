@@ -1,0 +1,4 @@
+module PixelCore {
+    umbrella header "PixelCore.h"
+    export *
+}
