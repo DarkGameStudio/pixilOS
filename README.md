@@ -1,4 +1,4 @@
 # pixelOS
-Bridge || communication -> cause &amp;&amp; effect
+Bridge -> cause &amp;&amp; effect
     
-    TYPED BY Bridge C based on objective C
+    objective C and Swift
